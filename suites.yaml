@@ -1,0 +1,7 @@
+baselines: baselines
+suites:
+  - name: claims FAQ demo
+    golden: examples/claims_faq.jsonl
+    agent: examples.faq_agent:answer
+    scorer: contains
+    max_drop: 2.0

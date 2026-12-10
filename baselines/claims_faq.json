@@ -1,0 +1,137 @@
+{
+  "suite": "claims_faq",
+  "golden_version": "d7bb4a1a9da9",
+  "agent": "examples.faq_agent:answer",
+  "created": "2026-12-10T19:07:13+00:00",
+  "accuracy": 0.75,
+  "by_tag": {
+    "claims": 0.5,
+    "cover": 0.6666666666666666,
+    "purchase": 1.0,
+    "refusal": 1.0,
+    "renewal": 1.0
+  },
+  "p95_latency_ms": 0.0,
+  "results": [
+    {
+      "id": "faq01",
+      "tags": [
+        "renewal"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.0033999676816165447,
+      "output": "The grace period for renewal is 30 days.",
+      "error": null
+    },
+    {
+      "id": "faq02",
+      "tags": [
+        "renewal"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.001800013706088066,
+      "output": "The grace period for renewal is 30 days.",
+      "error": null
+    },
+    {
+      "id": "faq03",
+      "tags": [
+        "purchase"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.001100008375942707,
+      "output": "You can cancel a new policy within 15 days of receiving it.",
+      "error": null
+    },
+    {
+      "id": "faq04",
+      "tags": [
+        "purchase"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.00100000761449337,
+      "output": "You can cancel a new policy within 15 days of receiving it.",
+      "error": null
+    },
+    {
+      "id": "faq05",
+      "tags": [
+        "claims"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.0007999478839337826,
+      "output": "Health claims are settled within 30 days of the last document.",
+      "error": null
+    },
+    {
+      "id": "faq06",
+      "tags": [
+        "claims"
+      ],
+      "score": 0.0,
+      "latency_ms": 0.001100008375942707,
+      "output": "NOT_IN_DOCUMENTS",
+      "error": null
+    },
+    {
+      "id": "faq07",
+      "tags": [
+        "claims"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.00100000761449337,
+      "output": "Cashless requests are decided within one hour.",
+      "error": null
+    },
+    {
+      "id": "faq08",
+      "tags": [
+        "claims"
+      ],
+      "score": 0.0,
+      "latency_ms": 0.001300009898841381,
+      "output": "NOT_IN_DOCUMENTS",
+      "error": null
+    },
+    {
+      "id": "faq09",
+      "tags": [
+        "cover"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.000900006853044033,
+      "output": "Road ambulance is covered up to Rs. 3,000 per hospitalisation.",
+      "error": null
+    },
+    {
+      "id": "faq10",
+      "tags": [
+        "cover"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.000800006091594696,
+      "output": "Room rent is payable up to 1 per cent of the sum insured per day.",
+      "error": null
+    },
+    {
+      "id": "faq11",
+      "tags": [
+        "cover"
+      ],
+      "score": 0.0,
+      "latency_ms": 0.00100000761449337,
+      "output": "NOT_IN_DOCUMENTS",
+      "error": null
+    },
+    {
+      "id": "faq12",
+      "tags": [
+        "refusal"
+      ],
+      "score": 1.0,
+      "latency_ms": 0.000800006091594696,
+      "output": "NOT_IN_DOCUMENTS",
+      "error": null
+    }
+  ]
+}

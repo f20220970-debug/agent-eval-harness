@@ -1,0 +1,12 @@
+{"id": "faq01", "input": {"question": "What is the grace period for renewal?"}, "expected": {"answer": "30 days"}, "tags": ["renewal"]}
+{"id": "faq02", "input": {"question": "How long is the grace period if I pay late?"}, "expected": {"answer": "30 days"}, "tags": ["renewal"]}
+{"id": "faq03", "input": {"question": "How many days is the free look period?"}, "expected": {"answer": "15 days"}, "tags": ["purchase"]}
+{"id": "faq04", "input": {"question": "Can I return the policy? What is the free look window?"}, "expected": {"answer": "15 days"}, "tags": ["purchase"]}
+{"id": "faq05", "input": {"question": "How long does claim settlement take?"}, "expected": {"answer": "30 days"}, "tags": ["claims"]}
+{"id": "faq06", "input": {"question": "When will my health claim be paid?"}, "expected": {"answer": "30 days"}, "tags": ["claims"]}
+{"id": "faq07", "input": {"question": "How fast is a cashless request decided?"}, "expected": {"answer": "one hour"}, "tags": ["claims"]}
+{"id": "faq08", "input": {"question": "How quickly does the insurer approve treatment at a network hospital without payment?"}, "expected": {"answer": "one hour"}, "tags": ["claims"]}
+{"id": "faq09", "input": {"question": "What is the ambulance limit?"}, "expected": {"answer": "Rs. 3,000"}, "tags": ["cover"]}
+{"id": "faq10", "input": {"question": "How much room rent is covered?"}, "expected": {"answer": "1 per cent"}, "tags": ["cover"]}
+{"id": "faq11", "input": {"question": "What is the daily cap on hospital room charges?"}, "expected": {"answer": "1 per cent"}, "tags": ["cover"]}
+{"id": "faq12", "input": {"question": "Is dental treatment covered?"}, "expected": {"answer": "NOT_IN_DOCUMENTS"}, "tags": ["refusal"]}
